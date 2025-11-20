@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  text-decoration: inherit;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+/* Global Lexend font override for ALL text elements */
+* {
+  font-family: 'Lexend', system-ui, Avenir, Helvetica, Arial, sans-serif !important;
+}
+
+/* Ensure Material-UI components use Lexend */
+.MuiTypography-root,
+.MuiButton-root,
+.MuiInputBase-root,
+.MuiInputBase-input,
+.MuiFormLabel-root,
+.MuiMenuItem-root,
+.MuiListItemText-primary,
+.MuiListItemText-secondary,
+.MuiTab-root,
+.MuiChip-root,
+.MuiAlert-root,
+.MuiDialog-root,
+.MuiTooltip-tooltip,
+.MuiSnackbar-root,
+.MuiCard-root,
+.MuiCardContent-root,
+.MuiAppBar-root,
+.MuiToolbar-root {
+  font-family: 'Lexend', system-ui, Avenir, Helvetica, Arial, sans-serif !important;
+}
+
+/* Ensure all text inputs use Lexend */
+input,
+textarea,
+select {
+  font-family: 'Lexend', system-ui, Avenir, Helvetica, Arial, sans-serif !important;
+}
+
+/* Ensure all headings use Lexend */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Lexend', system-ui, Avenir, Helvetica, Arial, sans-serif !important;
+}
+
+/* Ensure paragraphs and spans use Lexend */
+p, span, div, label {
+  font-family: 'Lexend', system-ui, Avenir, Helvetica, Arial, sans-serif !important;
+}
